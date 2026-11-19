@@ -70,6 +70,8 @@ local_conf_header:
   dev: |
     # Keep work dirs small; remove while debugging a recipe.
     INHERIT += "rm_work"
+  keep-boot-workdirs: | 
+    RM_WORK_EXCLUDE += "imx-boot u-boot-imx imx-atf"
   debug-login: |
     # DEV ONLY: passwordless root. Never in a product image.
     EXTRA_IMAGE_FEATURES += "allow-empty-password empty-root-password allow-root-login"
