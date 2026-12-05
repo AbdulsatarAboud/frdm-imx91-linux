@@ -1,0 +1,24 @@
+From 5bf56adc1a15c64c90f1b2e4e4a3f6565267cf9b Mon Sep 17 00:00:00 2001
+From: Abdulsatar Aboud <sataraboud@gmail.com>
+Date: Sat, 5 Dec 2026 17:47:08 +0200
+Subject: [PATCH] Added custom print message in u-boot
+
+Upstream-Status: Inappropriate [product branding]
+
+Signed-off-by: Abdulsatar Aboud <sataraboud@gmail.com>
+---
+ board/freescale/imx91_frdm/imx91_frdm.c | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/board/freescale/imx91_frdm/imx91_frdm.c b/board/freescale/imx91_frdm/imx91_frdm.c
+index b9dbd0e5db6..7a51d211a59 100644
+--- a/board/freescale/imx91_frdm/imx91_frdm.c
++++ b/board/freescale/imx91_frdm/imx91_frdm.c
+@@ -330,6 +330,7 @@ int board_init(void)
+ 		printf("BOARD: V%d.%d(ADC2:%d,ADC3:%d)\n", rev[0], rev[1], data[0], data[1]);
+ 	else
+ 		printf("BOARD: Unable to determine board version\n");
++	printf("Build: Ungwana by Abdulsatar\n");
+ 
+ #ifdef CONFIG_USB_TCPC
+ 	setup_typec();
